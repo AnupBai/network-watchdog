@@ -1,0 +1,3 @@
+1. The ping command operates on Network layer(3rd layer of OSI model).
+2. DNS operates on Application layer(7th layer of OSI model)
+3. ICMP Protocal is shown for the ping request.
